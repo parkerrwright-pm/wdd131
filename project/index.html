@@ -1,47 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="WDD 131 - Dynamic Web Fundamentals - Parker Wright - Final Project - Home Page">
+    <meta name="description" content="Explore nutrition, meal preparation, and wellness resources from Macro Plate.">
     <meta name="author" content="Parker Wright">
-    <!-- STYLE SHEETS -->
-    <link rel="stylesheet" href="styles.css">
-    <!-- phone-default -->
-    <link href="css/normalize.css" rel="stylesheet">
-    <!-- mobile-default -->
-    <link href="css/small.css" rel="stylesheet">
-    <!-- enhance-tablet -->
-    <link href="css/medium.css" rel="stylesheet">
-    <!-- enhance-desktop -->
-    <link href="css/large.css" rel="stylesheet">
+    <title>Home | Macro Plate Knowledge Hub</title>
 
-    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/webp" href="images/macroplate-logo-2026.webp">
+    <link rel="stylesheet" href="styles/hub.css">
+    <script src="scripts/main.js" defer></script>
 </head>
-<body>
-    <!-- HEADER -->
-    <header>
-        <h1>Welcome to My Final Project</h1>
-        <h2>WDD 131 - Dynamic Web Fundamentals</h2>
-    </header>
-    <!-- NAVIGATION -->
-    <nav>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-    </nav>
-    <!-- CONTENT -->
-    <main>
-        <h1>Home Page</h1>
-        <p>Welcome to my final project for WDD 131 - Dynamic Web Fundamentals. Here you will find information about my projects and contact details.</p>
-    </main>
-    <!-- FOOTER -->
-    <footer>
-        &copy; 2024 &bull; Parker Wright &bull; 123-555-6789
-    </footer>
 
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="index.html">
+                <img src="images/macroplate-logo-2026.webp" alt="Macro Plate Knowledge Hub home" width="1147"
+                    height="493">
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="knowledge-library.html">Knowledge Library</a></li>
+                    <li><a href="nutrition-tools.html">Nutrition Tools</a></li>
+                    <li><a href="get-started.html">Get Started</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <h1>Nutrition, Health &amp; Wellness Education</h1>
+                <p>Practical guidance, tools, and resources to help you reach your goals.</p>
+                <a class="button" href="knowledge-library.html">Explore Articles</a>
+            </div>
+            <div class="image-placeholder">Featured meal image coming soon</div>
+        </section>
+
+        <section>
+            <h2>Explore Nutrition Tools</h2>
+            <div class="card-grid">
+                <a class="card" href="knowledge-library.html">Find Your Nutrition Goal</a>
+                <a class="card" href="nutrition-tools.html#protein">Protein Estimator</a>
+                <a class="card" href="nutrition-tools.html#food-cost">Food Cost Calculator</a>
+                <a class="card" href="nutrition-tools.html#delivery">Check Delivery ZIP</a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Featured Articles</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>How Much Protein Do I Need?</h3>
+                </article>
+                <article class="card">
+                    <h3>Meal Prep for a Healthy Week</h3>
+                </article>
+                <article class="card">
+                    <h3>Healthy Eating After 40</h3>
+                </article>
+            </div>
+            <p>Articles will be available in the Knowledge Library.</p>
+        </section>
+
+        <section>
+            <h2>Get Nutrition Tips</h2>
+            <p>Nutrition, meal prep, and wellness updates. Newsletter signup is coming later.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="current-year">2026</span> Macro Plate Knowledge Hub</p>
+        </div>
+    </footer>
 </body>
+
 </html>
