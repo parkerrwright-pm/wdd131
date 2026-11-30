@@ -151,3 +151,42 @@
 .food-calculator .mixed-budget-summary .combined-total { font-size: 1.75rem; }
 .food-calculator #age-budget-breakdown dt { font-weight: 700; }
 .food-calculator #age-budget-breakdown dd { font-size: 0.95rem; font-weight: 400; }
+
+.delivery-checker { margin-block: 2rem; overflow-wrap: anywhere; }
+.delivery-checker * { box-sizing: border-box; }
+.delivery-checker label { display: block; font-weight: 700; margin-bottom: .5rem; }
+.delivery-fields { display: flex; flex-wrap: wrap; gap: .75rem; max-width: 36rem; }
+.delivery-fields input, .delivery-fields button { min-height: 48px; padding: .75rem; border: 1px solid #ad947f; border-radius: 4px; font: inherit; }
+.delivery-fields input { flex: 1 1 12rem; min-width: 0; max-width: 100%; }
+.delivery-fields button { background: #454b3b; color: white; cursor: pointer; }
+.delivery-checker :focus-visible { outline: 3px solid #7a8f6a; outline-offset: 3px; }
+.delivery-toast { margin-top: 1rem; width: 100%; max-width: 36rem; padding: 1rem; background: #f9f7f1; color: #333; border: 2px solid #454b3b; border-radius: 8px; display: flex; align-items: start; gap: .75rem; }
+.delivery-toast[data-state="success"] { background: #eef5e9; border-color: #387039; }
+.delivery-icon { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 32px; height: 32px; border-radius: 50%; background: #963b32; color: white; font-size: 1.35rem; font-weight: 700; }
+.delivery-toast[data-state="success"] .delivery-icon { background: #387039; }
+.delivery-toast[hidden] { display: none; }
+.delivery-toast[data-state="error"] { border-color: #963b32; }
+.delivery-toast p { margin: 0; flex: 1; }
+.delivery-toast button { background: transparent; color: #333; border: 0; min-width: 44px; min-height: 44px; font-size: 1.5rem; cursor: pointer; }
+#delivery-zip { font-size: max(16px, 1rem); }
+
+#delivery-toast { scroll-margin-bottom: 1.5rem; }
+
+.protein-calculator { margin-block: 2.5rem; }
+.protein-calculator [hidden] { display: none; }
+.protein-range { font-size: clamp(2rem, 6vw, 3rem); font-weight: 700; margin-block: .75rem; }
+.protein-calculator dd { margin: .25rem 0 1rem; font-weight: 700; }
+.protein-calculator summary { cursor: pointer; font-weight: 700; }
+.protein-calculator input { font-size: max(16px, 1rem); }
+
+.protein-calculator .protein-units { border: 0; padding: 0; margin: 0 0 1rem; }
+.protein-calculator .protein-units legend { padding: 0; }
+.protein-calculator .protein-units label { display: flex; align-items: center; gap: .5rem; margin: .35rem 0 0; min-height: 44px; cursor: pointer; }
+.protein-calculator .protein-units input { width: 20px; height: 20px; min-height: 0; margin: 0; padding: 0; accent-color: #454b3b; }
+
+.tool-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; margin: 1.5rem 0; }
+.tool-tabs[hidden], [role="tabpanel"][hidden] { display: none; }
+.tool-tabs button { min-width: 0; min-height: 48px; padding: .75rem .35rem; font: inherit; font-weight: 700; white-space: normal; overflow-wrap: anywhere; color: #454b3b; background: #f9f7f1; border: 1px solid #ad947f; border-bottom: 4px solid transparent; border-radius: 4px 4px 0 0; cursor: pointer; }
+.tool-tabs button[aria-selected="true"] { color: white; background: #454b3b; border-bottom-color: #ad947f; text-decoration: underline; text-underline-offset: .2em; }
+.tool-tabs button:focus-visible, [role="tabpanel"]:focus-visible { outline: 3px solid #7a8f6a; outline-offset: 3px; }
+[role="tabpanel"] { margin-top: 0; }

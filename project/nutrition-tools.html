@@ -16,9 +16,14 @@
 
     <link rel="icon" type="image/webp" href="images/macroplate-logo-2026.webp">
     <link rel="stylesheet" href="styles/hub.css">
-    <link rel="stylesheet" href="styles/food-cost.css">
+    <link rel="stylesheet" href="styles/food-cost.css?v=tabs1">
+    <script src="scripts/articles.js" defer></script>
+    <script src="scripts/article-cache.js" defer></script>
     <script src="scripts/main.js" defer></script>
     <script type="module" src="scripts/food-cost.js"></script>
+    <script type="module" src="scripts/delivery-checker.js?v=response6"></script>
+    <script type="module" src="scripts/protein.js"></script>
+<script type="module" src="scripts/tool-tabs.js"></script>
 </head>
 
 <body>
@@ -44,12 +49,16 @@
         <h1>Nutrition Tools</h1>
         <p>Use these tools to explore your nutrition and meal preparation needs.</p>
 
-        <section id="protein">
-            <h2>Protein Estimator</h2>
-            <p>Estimate your protein needs based on your weight and activity level.</p>
-            <p>Calculator coming later.</p>
-        </section>
 
+
+
+
+
+            <div id="tool-tabs" class="tool-tabs" aria-label="Nutrition tools" hidden>
+            <button id="tab-food-cost" type="button" data-tool="food-cost">Food Budget</button>
+            <button id="tab-delivery" type="button" data-tool="delivery">Delivery ZIP</button>
+            <button id="tab-protein" type="button" data-tool="protein">Protein</button>
+        </div>
         <section id="food-cost" class="food-calculator" aria-labelledby="food-cost-title">
             <h2 id="food-cost-title">Food Budget &amp; Meal Prep Calculator</h2>
             <p>Estimate your household grocery budget and explore Macro Plate meal-plan costs.</p>
@@ -204,23 +213,104 @@
             </div>
             <details>
                 <summary>Sources and calculation assumptions</summary>
-                <p>Eating out uses $14.50 per person, the midpoint of Salt Lake City estimates of $10 for fast food and $19 for an inexpensive restaurant meal (<a href="https://www.numbeo.com/cost-of-living/in/Salt-Lake-City">Numbeo</a>). This is a local planning estimate, not a statewide average or an all-in quote. Eating-out meals are distributed equally across household members. Meal prep replaces participants’ eating-out meals first, then home-prepared meals. Remaining groceries retain age-weighted shares. Dining prices are held constant across ages.</p>
-                <p>Assumes 3 meals per person daily, with plan meals shared evenly among participants. Grocery reductions are estimated from age-weighted shares; meals and snacks vary.</p>
+                <p>Eating out uses $14.50 per person, the midpoint of Salt Lake City estimates of $10 for fast food and $19 for an inexpensive restaurant meal.</p>
+                <p>Assumes 3 meals per person daily, with plan meals shared evenly among participants.</p>
                 <p>Grocery estimates use the <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/CostofFoodOct2026LowModLib.pdf">USDA October 2026 food-cost report</a> and its household-size adjustments. These national benchmarks are not Utah-specific quotes.</p>
-                <p>The age selector follows the <a href="https://groceriestracker.com/average-grocery-cost-calculator">reference calculator's household method</a>. Relative weights are adults 1.00, seniors 0.95, teens 0.98, children 0.79, and infants 0.54. These broad age weights are planning assumptions, not official USDA age-specific prices or individual nutrition advice.</p>
-                <p>The household-size benchmark uses the October 2026 USDA rates and size adjustments already used here: an average adult for one person, two adults for two, a child aged 6–8 for three, a child aged 9–11 for four, then average child costs through six. Above six, the reference's $228 per extra person is added before age weighting. Age mix is normalized against one adult unit per person for households of one or two; for larger households, two adult units plus 0.79 for each remaining member.</p>
-                <p>Monthly estimate = household-size benchmark × actual age-weight total ÷ reference age-weight total × diet multiplier. Weekly = monthly ÷ 4.333; annual = monthly × 12. Diet multipliers are Standard 1.00, Vegetarian 0.85, Vegan 0.81, Keto 1.30, Paleo 1.25, and Gluten-Free 1.13. Keep full precision until display. These assumptions may not reflect your receipts or infant feeding costs.</p>
-                <p>Weekly meal-plan total = package price × packages. The $10 weekly delivery fee is excluded from all totals. This is a plan-cost estimate, not a delivery availability check. The mixed household estimate allocates the original grocery budget by age-weighted shares. People off the meal plan keep their full share. Participants retain the portion for meals not covered by meal prep, assuming 21 meals per person weekly. Plan meals are shared evenly across selected adults, seniors, and teens. We do not recalculate household-size discounts for subgroups. More than 21 plan meals per participant requires a smaller plan or more participants. Average monthly amounts use 4.333 weeks; calculations keep full precision until displayed.</p>
-                <p>Plan prices come from the <a href="https://macroplatemealprep.com/menu/">Macro Plate menu</a>, checked November 29, 2026. Delivery cost and ZIP coverage are the business rules supplied for this project. Confirm current prices before ordering.</p>
+                <p>The household-size benchmark uses the October 2026 USDA rates and size adjustments.</p>
+                <p>Weekly meal-plan total = package price × packages. The mixed household estimate allocates the original grocery budget by age-weighted shares.</p>
+                <p>Plan prices come from the <a href="https://macroplatemealprep.com/menu/">Macro Plate menu</a>, Delivery cost and ZIP coverage may vary. Confirm current prices before ordering.</p>
             </details>
         </section>
 
-        <section id="delivery">
-            <h2>Delivery ZIP Code Checker</h2>
-            <p>Check whether Macro Plate Meal Prep delivers to your area.</p>
-            <p>ZIP code checker coming later.</p>
+        <section id="delivery" class="delivery-checker" aria-labelledby="delivery-title">
+            <h2 id="delivery-title">Delivery ZIP Code Checker</h2>
+            <p>Macro Plate Meal Prep currently delivers throughout Salt Lake County, Northern Utah County, and Southern Davis County.</p>
+            <form id="delivery-form" novalidate>
+                <label for="delivery-zip">Delivery ZIP code</label>
+                <div class="delivery-fields">
+                    <input id="delivery-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" placeholder="Enter ZIP code" required>
+                    <button type="submit">Check delivery</button>
+                </div>
+            </form>
+            <div id="delivery-toast" class="delivery-toast" hidden>
+                <span id="delivery-icon" class="delivery-icon" aria-hidden="true"></span>
+                <p id="delivery-message" role="status" aria-live="polite" aria-atomic="true"></p>
+                <button id="delivery-dismiss" type="button" aria-label="Dismiss delivery message">×</button>
+            </div>
         </section>
-    </main>
+
+        <section id="protein" class="food-calculator protein-calculator" aria-labelledby="protein-title">
+            <h2 id="protein-title">Protein Calculator</h2>
+            <p>Explore your estimated daily protein range and how it is calculated.</p>
+            <div class="calculator-grid">
+                <form id="protein-form">
+                    <fieldset>
+                        <legend>Your details</legend>
+                        <fieldset id="protein-units" class="protein-units">
+                            <legend>Units</legend>
+                            <label><input id="protein-us" type="radio" name="units" value="us" checked> <span>US</span></label>
+                            <label><input id="protein-metric" type="radio" name="units" value="metric"> <span>Metric</span></label>
+                        </fieldset>
+                        <label for="protein-age">Age</label>
+                        <input id="protein-age" name="age" type="number" min="18" max="80" step="1" value="30" required>
+                        <label for="protein-sex">Gender</label>
+                        <select id="protein-sex" name="sex">
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                        <label id="protein-weight-label" for="protein-weight">Weight (lb)</label>
+                        <input id="protein-weight" name="weight" type="number" min="0.1" step="any" value="160" required>
+                        <div id="protein-us-height">
+                            <label for="protein-feet">Height (feet)</label>
+                            <input id="protein-feet" name="feet" type="number" min="1" step="1" value="5" required>
+                            <label for="protein-inches">Additional inches</label>
+                            <input id="protein-inches" name="inches" type="number" min="0" max="11.99" step="any" value="10" required>
+                        </div>
+                        <div id="protein-metric-height" hidden>
+                            <label for="protein-height">Height (cm)</label>
+                            <input id="protein-height" name="height" type="number" min="0.1" step="any" value="177.8" disabled required>
+                        </div>
+                        <label for="protein-activity">Activity level</label>
+                        <select id="protein-activity" name="activity">
+                            <option value="1.2">Sedentary — little or no exercise</option>
+                            <option value="1.375" selected>Light — exercise 1–3 times/week</option>
+                            <option value="1.465">Moderate — exercise 4–5 times/week</option>
+                            <option value="1.55">Active — daily exercise or intense exercise 3–4 times/week</option>
+                            <option value="1.725">Very active — intense exercise 6–7 times/week</option>
+                            <option value="1.9">Extra active — very intense daily exercise or physical work</option>
+                        </select>
+                    </fieldset>
+                    <button type="reset">Reset</button>
+                </form>
+                <div>
+                    <div class="result-card" aria-live="polite" aria-atomic="true">
+                        <h3>Estimated Daily Protein Range</h3>
+                        <p id="protein-range" class="protein-range"></p>
+                        <p id="protein-error" role="status"></p>
+                        <p>Based on 10–35% of your estimated daily calories, using your weight, height, age, gender, and activity level.</p>
+                        <details>
+                            <summary>Other estimates</summary>
+                            <dl>
+                                <dt>Body-weight protein range</dt><dd id="protein-calorie-range"></dd>
+                                <dt>Estimated maintenance calories</dt><dd id="protein-calories"></dd>
+                                <dt>Reference lower-limit benchmark</dt><dd id="protein-lower-limit"></dd>
+                            </dl>
+                            <p>These estimates use different methods and are not interchangeable targets.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+            <details>
+                <summary>Sources and calculation assumptions</summary>
+                <p>For generally healthy adults ages 18–80. Pregnancy, breastfeeding, and medical nutrition needs require individual guidance from a qualified clinician or registered dietitian.</p>
+                <p>This tool reproduces the arithmetic of the <a href="https://www.calculator.net/protein-calculator.html">Calculator.net Protein Calculator</a>: body-weight range = 1.0–1.8 grams per kilogram daily; lower-limit benchmark = 0.83 grams per kilogram. These are reference estimates, not a personalized prescription or verified institutional endorsements.</p>
+                <p>The calorie-based range uses 10–35% of estimated maintenance calories, divided by 4.1 calories per gram to match the reference. Maintenance calories = Mifflin–St Jeor BMR × activity factor. BMR = 10 × weight in kg + 6.25 × height in cm − 5 × age, plus 5 for male or minus 161 for female. Activity factors range from 1.2 to 1.9. See the <a href="https://www.calculator.net/bmr-calculator.html">reference BMR formulas</a>. No calorie deficit or surplus is applied.</p>
+                <p>Separately, the adult RDA is 0.8 g/kg/day (<a href="https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/protein-and-heart-health/">American Heart Association</a>). The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/">ISSN position statement</a> describes 1.4–2.0 g/kg/day for most exercising individuals. These benchmarks serve different purposes and are not blended into the displayed reference range.</p>
+                <p>Exercise means approximately 15–30 minutes of elevated heart rate; intense exercise means 45–120 minutes. One pound = 0.45359237 kg and one inch = 2.54 cm. Results are rounded to whole grams only for display. Your details stay in this page and are not saved or sent to a server.</p>
+            </details>
+            <p class="protein-article-link"><a href="article.html?id=how-much-protein-do-i-need">Learn more: How Much Protein Do I Need?</a></p>
+        </section>
+</main>
     <footer class="site-footer">
         <div class="container">
             <p>&copy; <span id="current-year">2026</span> Macro Plate Knowledge Hub</p>

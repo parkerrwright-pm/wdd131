@@ -27,6 +27,25 @@ function displayArticleList() {
     });
 }
 
+function addArticleLinks(element, text) {
+    const links = /\[([^\]]+)\]\(([^\s)]+)\)/g;
+    let position = 0;
+    for (const match of text.matchAll(links)) {
+        element.append(document.createTextNode(text.slice(position, match.index)));
+        const url = new URL(match[2], window.location.href);
+        if (url.protocol === "https:" || url.protocol === "http:") {
+            const link = document.createElement("a");
+            link.textContent = match[1];
+            link.href = url.href;
+            element.append(link);
+        } else {
+            element.append(document.createTextNode(match[1]));
+        }
+        position = match.index + match[0].length;
+    }
+    element.append(document.createTextNode(text.slice(position)));
+}
+
 function displayMarkdown(markdown) {
     const blocks = markdown.trim().split(/\r?\n\s*\r?\n/);
 
@@ -54,7 +73,7 @@ function displayMarkdown(markdown) {
 
             block.split(/\r?\n/).forEach((line) => {
                 const item = document.createElement("li");
-                item.textContent = line.replace(/^- /, "");
+                addArticleLinks(item, line.replace(/^- /, ""));
                 list.appendChild(item);
             });
 
@@ -63,7 +82,7 @@ function displayMarkdown(markdown) {
             }
         } else {
             const paragraph = document.createElement("p");
-            paragraph.textContent = block;
+            addArticleLinks(paragraph, block);
             paragraph.style.whiteSpace = "pre-line";
             articleContent.appendChild(paragraph);
         }
@@ -83,13 +102,7 @@ async function displayArticle() {
     document.title = `${article.title} | Macro Plate Knowledge Hub`;
 
     try {
-        const response = await fetch(article.file);
-
-        if (!response.ok) {
-            throw new Error(`Could not load article: ${response.status}`);
-        }
-
-        const markdown = await response.text();
+        const markdown = await loadArticleMarkdown(article);
         displayMarkdown(markdown);
     } catch (error) {
         console.error(error);
