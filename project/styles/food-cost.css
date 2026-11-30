@@ -1,0 +1,153 @@
+.food-calculator { --primary: #454b3b; --surface: #fff; --border: #ad947f; }
+.food-calculator *, .food-calculator *::before, .food-calculator *::after { box-sizing: border-box; }
+.food-calculator { overflow-wrap: anywhere; }
+.food-calculator .calculator-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.food-calculator fieldset, .food-calculator .result-card { min-width: 0; margin: 0 0 1.25rem; padding: 1.25rem; border: 1px solid var(--border); background: var(--surface); border-radius: 8px; }
+.food-calculator legend { padding-inline: 0.4rem; font-weight: 700; }
+.food-calculator label { display: block; font-weight: 700; margin-top: 1rem; }
+.food-calculator input, .food-calculator select, .food-calculator button { max-width: 100%; width: 100%; min-height: 48px; padding: 0.75rem; font: inherit; border: 1px solid var(--border); border-radius: 4px; }
+.food-calculator input, .food-calculator select { background: white; color: #171a16; }
+.food-calculator small { display: block; margin-top: 0.35rem; font-size: 0.875rem; }
+.food-calculator button { background: var(--primary); color: white; cursor: pointer; margin-bottom: 0.75rem; }
+.food-calculator button[type="reset"] { background: transparent; color: var(--primary); }
+.food-calculator :focus-visible { outline: 3px solid #454b3b; outline-offset: 3px; }
+.food-calculator [hidden] { display: none; }
+.food-calculator dl { margin: 0; }
+.food-calculator dt { margin-top: 0.8rem; }
+.food-calculator dd { margin: 0; font-size: 1.35rem; font-weight: 700; }
+.food-calculator .error { color: #8b2020; font-weight: 700; }
+.food-calculator .result-card h3 { margin-top: 0; }
+.food-calculator details { margin-block: 1rem; }
+.food-calculator summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 760px) {
+    .food-calculator .calculator-grid { grid-template-columns: minmax(0, 1fr); }
+    .food-calculator fieldset, .food-calculator .result-card { padding: 1rem; }
+}
+
+/* Shopping choices remain native radios for keyboard and screen-reader use. */
+.food-calculator fieldset.shopping-options {
+    margin: 1.25rem 0 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+.food-calculator .shopping-options legend {
+    padding: 0;
+    margin-bottom: 0.75rem;
+}
+.food-calculator label.shopping-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin: 0 0 0.75rem;
+    padding: 1rem;
+    border: 1px solid #d6d8d1;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+.food-calculator .shopping-option input[type="radio"] {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    min-height: 0;
+    margin: 0.2rem 0 0;
+    padding: 0;
+    accent-color: var(--primary);
+}
+.food-calculator .shopping-option > span { min-width: 0; }
+.food-calculator .shopping-option small { font-weight: 400; }
+.food-calculator .shopping-title { font-weight: 700; }
+.food-calculator .selected-label {
+    display: none;
+    margin-left: 0.4rem;
+    font-size: 0.875rem;
+}
+.food-calculator .shopping-option:has(input:checked) {
+    border-color: var(--primary);
+    background: #edf0e7;
+}
+.food-calculator .shopping-option:has(input:checked) .selected-label { display: inline; }
+.food-calculator .shopping-option:focus-within {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.food-calculator fieldset.household-members {
+    border: 0;
+    padding: 0;
+    margin: 1rem 0;
+    background: transparent;
+}
+.food-calculator .household-members legend { padding: 0; }
+.food-calculator #household-total { margin: 0.5rem 0; text-align: right; }
+.food-calculator .member-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    border: 1px solid #d6d8d1;
+    border-radius: 8px;
+}
+.food-calculator .member-row > div:first-child { min-width: 0; }
+.food-calculator .member-row label { margin: 0; }
+.food-calculator .member-row small { margin: 0; }
+.food-calculator .member-controls { display: flex; gap: 0.25rem; align-items: center; flex-shrink: 0; }
+.food-calculator .member-controls button {
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+    margin: 0;
+    color: var(--primary);
+    background: white;
+    border-color: #d6d8d1;
+    border-radius: 50%;
+    font-size: 1.25rem;
+}
+.food-calculator .member-controls button:disabled { opacity: 0.4; cursor: default; }
+.food-calculator .member-controls input {
+    width: 40px;
+    min-height: 44px;
+    padding: 0.25rem;
+    text-align: center;
+    border: 0;
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+.food-calculator .member-controls input::-webkit-inner-spin-button,
+.food-calculator .member-controls input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.food-calculator .live-grocery { text-align: center; }
+.food-calculator .monthly-total { font-size: 2.25rem; font-weight: 700; line-height: 1.2; margin: 1rem 0; }
+@media (max-width: 360px) {
+    .food-calculator .member-row { padding: 0.5rem 0.25rem; gap: 0.25rem; }
+    .food-calculator .member-controls { gap: 0; }
+    .food-calculator .member-controls input { width: 28px; }
+}
+
+.food-calculator .period-switch { display: flex; padding: 0.35rem; gap: 0.35rem; border-radius: 10px; background: #e8eae4; margin-bottom: 1rem; }
+.food-calculator .period-switch button { margin: 0; background: transparent; color: var(--primary); border: 0; font-weight: 700; }
+.food-calculator .period-switch button[aria-pressed="true"] { background: white; text-decoration: underline; text-underline-offset: 0.3rem; box-shadow: 0 1px 3px #0002; }
+.food-calculator .plan-summary { text-align: center; }
+.food-calculator .per-person-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.food-calculator .per-person-grid > div { min-width: 0; padding: 0.8rem 0.5rem; background: #f4f5f1; border-radius: 8px; text-align: center; }
+.food-calculator .per-person-grid span { display: block; font-size: 0.875rem; }
+.food-calculator .per-person-grid strong { display: block; margin-top: 0.5rem; font-size: 1.2rem; overflow-wrap: anywhere; }
+.food-calculator .comparison-difference { font-weight: 700; }
+@media (min-width: 761px) { .food-calculator .calculator-results { position: sticky; top: 1rem; } }
+
+.food-calculator .suggestion-button {
+    width: auto;
+    margin-top: 0.75rem;
+    background: transparent;
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+.food-calculator fieldset.meal-participants { border: 0; padding: 0; margin: 1rem 0; }
+.food-calculator .meal-participants legend { padding: 0; }
+.food-calculator .mixed-budget-summary dd { font-size: 1.2rem; }
+.food-calculator .mixed-budget-summary .combined-total { font-size: 1.75rem; }
+.food-calculator #age-budget-breakdown dt { font-weight: 700; }
+.food-calculator #age-budget-breakdown dd { font-size: 0.95rem; font-weight: 400; }

@@ -16,7 +16,9 @@
 
     <link rel="icon" type="image/webp" href="images/macroplate-logo-2026.webp">
     <link rel="stylesheet" href="styles/hub.css">
+    <link rel="stylesheet" href="styles/food-cost.css">
     <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/food-cost.js"></script>
 </head>
 
 <body>
@@ -48,10 +50,169 @@
             <p>Calculator coming later.</p>
         </section>
 
-        <section id="food-cost">
-            <h2>Food Cost Calculator</h2>
-            <p>Explore your household food costs and compare meal preparation options.</p>
-            <p>Calculator coming later.</p>
+        <section id="food-cost" class="food-calculator" aria-labelledby="food-cost-title">
+            <h2 id="food-cost-title">Food Budget &amp; Meal Prep Calculator</h2>
+            <p>Estimate your household grocery budget and explore Macro Plate meal-plan costs.</p>
+            <div class="calculator-grid">
+                <form id="food-cost-form">
+                    <fieldset>
+                        <legend>Household food cost estimate</legend>
+                        <fieldset class="household-members">
+                            <legend>Who's in your household?</legend>
+                            <p id="household-total">1 person</p>
+                            <div class="member-row">
+                                <div><label for="members-adults">Adults</label><small>Ages 19–50</small></div>
+                                <div class="member-controls">
+                                    <button type="button" data-group="adults" data-step="-1" aria-label="Remove one adult">−</button>
+                                    <input id="members-adults" name="adults" type="number" min="0" max="12" step="1" value="1" aria-label="Number of adults" required>
+                                    <button type="button" data-group="adults" data-step="1" aria-label="Add one adult">+</button>
+                                </div>
+                            </div>
+                            <div class="member-row">
+                                <div><label for="members-seniors">Seniors</label><small>Ages 51+</small></div>
+                                <div class="member-controls">
+                                    <button type="button" data-group="seniors" data-step="-1" aria-label="Remove one senior">−</button>
+                                    <input id="members-seniors" name="seniors" type="number" min="0" max="12" step="1" value="0" aria-label="Number of seniors" required>
+                                    <button type="button" data-group="seniors" data-step="1" aria-label="Add one senior">+</button>
+                                </div>
+                            </div>
+                            <div class="member-row">
+                                <div><label for="members-teens">Teens</label><small>Ages 12–18</small></div>
+                                <div class="member-controls">
+                                    <button type="button" data-group="teens" data-step="-1" aria-label="Remove one teen">−</button>
+                                    <input id="members-teens" name="teens" type="number" min="0" max="12" step="1" value="0" aria-label="Number of teens" required>
+                                    <button type="button" data-group="teens" data-step="1" aria-label="Add one teen">+</button>
+                                </div>
+                            </div>
+                            <div class="member-row">
+                                <div><label for="members-children">Children</label><small>Ages 3–11</small></div>
+                                <div class="member-controls">
+                                    <button type="button" data-group="children" data-step="-1" aria-label="Remove one child">−</button>
+                                    <input id="members-children" name="children" type="number" min="0" max="12" step="1" value="0" aria-label="Number of children" required>
+                                    <button type="button" data-group="children" data-step="1" aria-label="Add one child">+</button>
+                                </div>
+                            </div>
+                            <div class="member-row">
+                                <div><label for="members-infants">Infants</label><small>Ages 0–2</small></div>
+                                <div class="member-controls">
+                                    <button type="button" data-group="infants" data-step="-1" aria-label="Remove one infant">−</button>
+                                    <input id="members-infants" name="infants" type="number" min="0" max="12" step="1" value="0" aria-label="Number of infants" required>
+                                    <button type="button" data-group="infants" data-step="1" aria-label="Add one infant">+</button>
+                                </div>
+                            </div>
+                        </fieldset>
+                        <label for="diet-type">Diet type</label>
+                        <select id="diet-type" name="dietType">
+                            <option value="standard" selected>Standard</option>
+                            <option value="vegetarian">Vegetarian</option>
+                            <option value="vegan">Vegan</option>
+                            <option value="keto">Keto</option>
+                            <option value="paleo">Paleo</option>
+                            <option value="glutenFree">Gluten-Free</option>
+                        </select>
+                        <fieldset class="shopping-options">
+                            <legend>Shopping style</legend>
+                            <label class="shopping-option" for="style-budget">
+                                <input id="style-budget" type="radio" name="style" value="budget" required>
+                                <span>
+                                    <span class="shopping-title">Budget <span class="selected-label">Selected</span></span>
+                                    <small>Store brands, sales, and everyday basics.</small>
+                                </span>
+                            </label>
+                            <label class="shopping-option" for="style-standard">
+                                <input id="style-standard" type="radio" name="style" value="moderate" checked>
+                                <span>
+                                    <span class="shopping-title">Standard <span class="selected-label">Selected</span></span>
+                                    <small>A mix of store brands and name brands.</small>
+                                </span>
+                            </label>
+                            <label class="shopping-option" for="style-premium">
+                                <input id="style-premium" type="radio" name="style" value="premium">
+                                <span>
+                                    <span class="shopping-title">Premium <span class="selected-label">Selected</span></span>
+                                    <small>Organic, specialty, and premium brands.</small>
+                                </span>
+                            </label>
+                        </fieldset>
+                        <label for="outings">Eating out: times per week</label>
+                        <input id="outings" name="outings" type="number" min="0" max="21" step="0.5" value="0" required>
+                        <label for="dining-people">Average family members per outing</label>
+                        <input id="dining-people" name="diningPeople" type="number" min="0" max="1" step="0.1" value="1" required>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Your Macro Plate meal plan</legend>
+                        <label for="meal-plan">Macro Plate plan</label>
+                        <select id="meal-plan" name="plan">
+                            <optgroup label="10-meal plans">
+                                <option value="weightLoss">Weight Loss — 10 meals, $150/week</option>
+                                <option value="maintenance" selected>Maintenance — 10 meals, $150/week</option>
+                                <option value="muscle10">Muscle Gain — 10 meals, $190/week</option>
+                            </optgroup>
+                            <optgroup label="15 meals — Breakfast, Lunch &amp; Dinner">
+                                <option value="weightLoss15">Weight Loss — 15 meals, $180/week</option>
+                                <option value="maintenance15">Maintenance — 15 meals, $180/week</option>
+                                <option value="muscle">Muscle Gain — 15 meals, $225/week</option>
+                            </optgroup>
+                        </select>
+                        <label for="meal-prep-members">Family members on meal prep</label>
+                        <input id="meal-prep-members" name="mealPrepMembers" type="number" min="0" max="1" step="1" value="1" aria-describedby="meal-prep-members-help" required>
+                        <small id="meal-prep-members-help">One weekly plan package per person.</small>
+                    </fieldset>
+                    <p id="cost-error" class="error" role="alert"></p>
+                    <button type="reset">Reset</button>
+                </form>
+                <aside class="calculator-results" aria-label="Budget results">
+                    <div class="period-switch" role="group" aria-label="Show costs by week or month">
+                        <button type="button" data-period="weekly" aria-pressed="true">Weekly</button>
+                        <button type="button" data-period="monthly" aria-pressed="false">Monthly</button>
+                    </div>
+                    <div class="result-card live-grocery" aria-labelledby="monthly-title">
+                        <h3 id="monthly-title">Weekly Grocery Budget</h3>
+                        <div aria-live="polite" aria-atomic="true">
+                            <p id="monthly-grocery" class="monthly-total"></p>
+                            <p id="grocery-summary"></p>
+                        </div>
+                        <div class="per-person-grid">
+                            <div><span>Per person / week</span><strong id="person-week"></strong></div>
+                            <div><span>Per person / month</span><strong id="person-month"></strong></div>
+                        </div>
+                        <p id="grocery-message" role="status"></p>
+                    </div>
+                    <div id="cost-results" class="result-card plan-summary">
+                        <h3>Macro Plate Meal Prep</h3>
+                        <p id="plan-total" class="monthly-total"></p>
+                        <p id="plan-summary"></p>
+                        <small id="plan-delivery-note">Delivery: $10 per week.</small>
+                    </div>
+                    <div class="result-card meal-comparison" aria-labelledby="comparison-title">
+                        <h3 id="comparison-title">Food Budget Before &amp; After Meal Prep</h3>
+                        <p id="mixed-participants"></p>
+                        <div id="mixed-budget-values">
+                            <dl class="mixed-budget-summary">
+                                <dt>Before meal prep: groceries + eating out</dt><dd id="before-budget"></dd>
+                                <dt>Eating out before meal prep</dt><dd id="dining-before"></dd>
+                                <dt>Eating out with meal prep</dt><dd id="dining-after"></dd>
+                                <dt>Groceries for people off the plan</dt><dd id="off-plan-groceries"></dd>
+                                <dt>Remaining groceries for people on the plan</dt><dd id="on-plan-groceries"></dd>
+                                <dt>Total remaining groceries</dt><dd id="remaining-groceries"></dd>
+                                <dt>With meal prep: meals + groceries + eating out</dt><dd id="combined-budget" class="combined-total"></dd>
+                            </dl>
+                        </div>
+                        <p id="mixed-difference" class="comparison-difference" role="status"></p>
+                    </div>
+                </aside>
+            </div>
+            <details>
+                <summary>Sources and calculation assumptions</summary>
+                <p>Eating out uses $14.50 per person, the midpoint of Salt Lake City estimates of $10 for fast food and $19 for an inexpensive restaurant meal (<a href="https://www.numbeo.com/cost-of-living/in/Salt-Lake-City">Numbeo</a>). This is a local planning estimate, not a statewide average or an all-in quote. Eating-out meals are distributed equally across household members. Meal prep replaces participants’ eating-out meals first, then home-prepared meals. Remaining groceries retain age-weighted shares. Dining prices are held constant across ages.</p>
+                <p>Assumes 3 meals per person daily, with plan meals shared evenly among participants. Grocery reductions are estimated from age-weighted shares; meals and snacks vary.</p>
+                <p>Grocery estimates use the <a href="https://fns-prod.azureedge.us/sites/default/files/resource-files/CostofFoodOct2026LowModLib.pdf">USDA October 2026 food-cost report</a> and its household-size adjustments. These national benchmarks are not Utah-specific quotes.</p>
+                <p>The age selector follows the <a href="https://groceriestracker.com/average-grocery-cost-calculator">reference calculator's household method</a>. Relative weights are adults 1.00, seniors 0.95, teens 0.98, children 0.79, and infants 0.54. These broad age weights are planning assumptions, not official USDA age-specific prices or individual nutrition advice.</p>
+                <p>The household-size benchmark uses the October 2026 USDA rates and size adjustments already used here: an average adult for one person, two adults for two, a child aged 6–8 for three, a child aged 9–11 for four, then average child costs through six. Above six, the reference's $228 per extra person is added before age weighting. Age mix is normalized against one adult unit per person for households of one or two; for larger households, two adult units plus 0.79 for each remaining member.</p>
+                <p>Monthly estimate = household-size benchmark × actual age-weight total ÷ reference age-weight total × diet multiplier. Weekly = monthly ÷ 4.333; annual = monthly × 12. Diet multipliers are Standard 1.00, Vegetarian 0.85, Vegan 0.81, Keto 1.30, Paleo 1.25, and Gluten-Free 1.13. Keep full precision until display. These assumptions may not reflect your receipts or infant feeding costs.</p>
+                <p>Weekly meal-plan total = package price × packages. The $10 weekly delivery fee is excluded from all totals. This is a plan-cost estimate, not a delivery availability check. The mixed household estimate allocates the original grocery budget by age-weighted shares. People off the meal plan keep their full share. Participants retain the portion for meals not covered by meal prep, assuming 21 meals per person weekly. Plan meals are shared evenly across selected adults, seniors, and teens. We do not recalculate household-size discounts for subgroups. More than 21 plan meals per participant requires a smaller plan or more participants. Average monthly amounts use 4.333 weeks; calculations keep full precision until displayed.</p>
+                <p>Plan prices come from the <a href="https://macroplatemealprep.com/menu/">Macro Plate menu</a>, checked November 29, 2026. Delivery cost and ZIP coverage are the business rules supplied for this project. Confirm current prices before ordering.</p>
+            </details>
         </section>
 
         <section id="delivery">

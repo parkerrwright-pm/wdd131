@@ -87,6 +87,7 @@ h2 {
     margin: 0 0 0.5rem;
     border-bottom: 4px solid #596321;
     color: #304015;
+    font-family: "Playfair Display", Georgia, serif;
     font-size: 1.4rem;
     line-height: 1.3;
 }
@@ -104,6 +105,28 @@ code {
     padding: 0.1rem 0.3rem;
     background: #dce8c9;
     overflow-wrap: anywhere;
+}
+
+.wireframe-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.wireframe-grid figure {
+    margin: 0;
+}
+
+.wireframe-grid figcaption {
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.wireframe-grid img {
+    width: 100%;
+}
+
+.wireframe-mobile {
+    max-width: 18rem;
 }
 
 .color-grid {
