@@ -1,43 +1,9 @@
-import { supportedZipCodes } from "./food-cost-core.js";
-
-const form = document.querySelector("#delivery-form");
-const zipInput = document.querySelector("#delivery-zip");
-const toast = document.querySelector("#delivery-toast");
-const icon = document.querySelector("#delivery-icon");
-const message = document.querySelector("#delivery-message");
-
-form.addEventListener("submit", event => {
-    event.preventDefault();
-    const zip = zipInput.value.trim();
-    if (!/^\d{5}$/.test(zip)) {
-        message.textContent = "Enter a valid 5-digit ZIP code.";
-        toast.dataset.state = "error";
-        zipInput.setAttribute("aria-invalid", "true");
-    } else {
-        zipInput.removeAttribute("aria-invalid");
-        const supported = supportedZipCodes.includes(zip);
-        message.textContent = supported
-            ? `We deliver to ${zip}. Standard delivery is $10 per delivery.`
-            : `We do not currently deliver to ${zip}. Please double-check your ZIP code and try again. We currently deliver to Salt Lake County, Northern Utah County, and Southern Davis County.`;
-        toast.dataset.state = supported ? "success" : "error";
-    }
-    icon.textContent = toast.dataset.state === "success" ? "✓" : "!";
-    toast.hidden = false;
-    zipInput.blur();
-    // Let the keyboard close before bringing the response into view.
-    window.setTimeout(() => {
-        if (!toast.hidden) {
-            toast.scrollIntoView({ block: "end", inline: "nearest", behavior: "smooth" });
-        }
-    }, 350);
-});
-
-document.querySelector("#delivery-dismiss").addEventListener("click", () => {
-    toast.hidden = true;
-    zipInput.focus();
-});
-zipInput.addEventListener("input", () => {
-    toast.hidden = true;
-    zipInput.removeAttribute("aria-invalid");
-});
-
+export const supportedZipCodes = [
+    "84006", "84009", "84020", "84044", "84047", "84065", "84070", "84081",
+    "84084", "84088", "84092", "84093", "84094", "84095", "84096", "84101",
+    "84102", "84103", "84104", "84105", "84106", "84107", "84108", "84109",
+    "84111", "84112", "84113", "84114", "84115", "84116", "84117", "84118",
+    "84119", "84120", "84121", "84123", "84124", "84128", "84129",
+    "84003", "84004", "84005", "84043", "84045", "84062",
+    "84010", "84011", "84014", "84025", "84054", "84087"
+];

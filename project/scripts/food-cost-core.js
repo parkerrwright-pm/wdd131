@@ -1,3 +1,5 @@
+import { supportedZipCodes } from "./delivery-checker.js";
+
 // USDA October 2026 monthly amounts; grocery-only, all meals prepared at home.
 const rates = {
     budget: { male: 318.5, female: 277, youngerChild: 262.1, olderChild: 271.4 },
@@ -24,16 +26,6 @@ export const plans = {
     weightLoss15: { name: "Weight Loss — Breakfast, Lunch & Dinner", price: 180, meals: 15 },
     maintenance15: { name: "Maintenance — Breakfast, Lunch & Dinner", price: 180, meals: 15 }
 };
-
-export const supportedZipCodes = [
-    "84006", "84009", "84020", "84044", "84047", "84065", "84070", "84081",
-    "84084", "84088", "84092", "84093", "84094", "84095", "84096", "84101",
-    "84102", "84103", "84104", "84105", "84106", "84107", "84108", "84109",
-    "84111", "84112", "84113", "84114", "84115", "84116", "84117", "84118",
-    "84119", "84120", "84121", "84123", "84124", "84128", "84129",
-    "84003", "84004", "84005", "84043", "84045", "84062",
-    "84010", "84011", "84014", "84025", "84054", "84087"
-];
 
 function requireNumber(value, min, max, name, whole = false) {
     if (!Number.isFinite(value) || value < min || value > max || (whole && !Number.isInteger(value))) {
