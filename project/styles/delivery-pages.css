@@ -1,0 +1,28 @@
+.delivery-page { overflow-wrap: anywhere; }
+.delivery-page [hidden] { display: none; }
+.delivery-breadcrumbs { display: flex; flex-wrap: wrap; gap: .5rem; font-size: .95rem; }
+.delivery-breadcrumbs span { color: var(--text); }
+.delivery-intro { max-width: 50rem; margin-block: 2rem; }
+.delivery-intro h1 { font-size: clamp(2rem, 4vw, 3rem); margin-block: .5rem 1rem; }
+.delivery-eyebrow { font-weight: 700; color: var(--primary); }
+.delivery-fee { display: inline-block; padding: .65rem 1rem; background: #e4e9df; border-radius: 4px; font-weight: 700; }
+.delivery-area-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; padding: 0; list-style: none; }
+.delivery-area-grid > li { padding: 1.25rem; border: 1px solid var(--secondary); background: white; border-radius: 6px; min-width: 0; }
+.delivery-area-grid h3 { margin-top: 0; }
+.delivery-area-grid p:last-child { margin-bottom: 0; }
+.delivery-zips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+.delivery-zips li { padding: .35rem .65rem; background: white; border: 1px solid var(--accent); border-radius: 4px; }
+.delivery-coverage-note { max-width: 48rem; }
+.delivery-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.delivery-actions .button { min-height: 48px; border: 1px solid var(--primary); border-radius: 4px; }
+.delivery-actions .delivery-secondary { background: transparent; color: var(--primary); }
+.delivery-page a:focus-visible { outline: 3px solid var(--secondary); outline-offset: 3px; }
+.delivery-page .site-footer a, .site-footer a { color: white; }
+.delivery-response { flex: 1; min-width: 0; }
+#delivery-area-links ul { margin: .75rem 0 0; padding-left: 1.25rem; }
+#delivery-area-links a { display: inline-block; padding-block: .3rem; }
+
+#delivery-areas { scroll-margin-top: 1.25rem; }
+.delivery-areas { margin-block: 1.5rem; }
+.delivery-areas > summary { width: fit-content; color: var(--primary); cursor: pointer; text-decoration: underline; font-weight: 700; }
+.delivery-areas > summary:focus-visible { outline: 3px solid var(--secondary); outline-offset: 3px; }

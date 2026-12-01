@@ -1,0 +1,358 @@
+{
+  "deliveryFee": 10,
+  "regions": [
+    {
+      "name": "Salt Lake County",
+      "slug": "salt-lake-county",
+      "summary": "Delivery coverage for the Salt Lake County cities and communities listed below.",
+      "localities": [
+        {
+          "name": "Alta",
+          "slug": "alta",
+          "zipCodes": [
+            "84092"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Alta and Sandy."
+        },
+        {
+          "name": "Bluffdale",
+          "slug": "bluffdale",
+          "zipCodes": [
+            "84065"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Bluffdale and Riverton."
+        },
+        {
+          "name": "Brighton",
+          "slug": "brighton",
+          "zipCodes": [
+            "84121"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Brighton, Cottonwood Heights, Holladay, and Murray."
+        },
+        {
+          "name": "Copperton",
+          "slug": "copperton",
+          "zipCodes": [
+            "84006"
+          ],
+          "summary": "Macro Plate Meal Prep supports Copperton through ZIP code 84006. This is part of our Salt Lake County delivery service area."
+        },
+        {
+          "name": "Cottonwood Heights",
+          "slug": "cottonwood-heights",
+          "zipCodes": [
+            "84093",
+            "84121"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Cottonwood Heights, Brighton, Holladay, Murray, and Sandy."
+        },
+        {
+          "name": "Draper",
+          "slug": "draper",
+          "zipCodes": [
+            "84020"
+          ],
+          "summary": "Macro Plate Meal Prep supports Draper through ZIP code 84020. This is part of our Salt Lake County delivery service area."
+        },
+        {
+          "name": "Emigration Canyon",
+          "slug": "emigration-canyon",
+          "zipCodes": [
+            "84108"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Emigration Canyon and Salt Lake City."
+        },
+        {
+          "name": "Herriman",
+          "slug": "herriman",
+          "zipCodes": [
+            "84096"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Herriman and Riverton."
+        },
+        {
+          "name": "Holladay",
+          "slug": "holladay",
+          "zipCodes": [
+            "84117",
+            "84121",
+            "84124"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Holladay, Brighton, Cottonwood Heights, Millcreek, and Murray."
+        },
+        {
+          "name": "Kearns",
+          "slug": "kearns",
+          "zipCodes": [
+            "84118"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Kearns, Taylorsville, and West Valley City."
+        },
+        {
+          "name": "Magna",
+          "slug": "magna",
+          "zipCodes": [
+            "84044"
+          ],
+          "summary": "Macro Plate Meal Prep supports Magna through ZIP code 84044. This is part of our Salt Lake County delivery service area."
+        },
+        {
+          "name": "Midvale",
+          "slug": "midvale",
+          "zipCodes": [
+            "84047"
+          ],
+          "summary": "Macro Plate Meal Prep supports Midvale through ZIP code 84047. This is part of our Salt Lake County delivery service area."
+        },
+        {
+          "name": "Millcreek",
+          "slug": "millcreek",
+          "zipCodes": [
+            "84106",
+            "84107",
+            "84109",
+            "84117",
+            "84124"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Millcreek, Holladay, Murray, Salt Lake City, and South Salt Lake."
+        },
+        {
+          "name": "Murray",
+          "slug": "murray",
+          "zipCodes": [
+            "84107",
+            "84121",
+            "84123"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Murray, Brighton, Cottonwood Heights, Holladay, Millcreek, and Taylorsville."
+        },
+        {
+          "name": "Riverton",
+          "slug": "riverton",
+          "zipCodes": [
+            "84065",
+            "84096"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Riverton, Bluffdale, and Herriman."
+        },
+        {
+          "name": "Salt Lake City",
+          "slug": "salt-lake-city",
+          "zipCodes": [
+            "84101",
+            "84102",
+            "84103",
+            "84104",
+            "84105",
+            "84106",
+            "84108",
+            "84109",
+            "84111",
+            "84112",
+            "84113",
+            "84114",
+            "84116"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Salt Lake City, Emigration Canyon, Millcreek, and South Salt Lake."
+        },
+        {
+          "name": "Sandy",
+          "slug": "sandy",
+          "zipCodes": [
+            "84070",
+            "84092",
+            "84093",
+            "84094"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Sandy, Alta, Cottonwood Heights, and White City."
+        },
+        {
+          "name": "South Jordan",
+          "slug": "south-jordan",
+          "zipCodes": [
+            "84009",
+            "84095"
+          ],
+          "summary": "Macro Plate Meal Prep supports South Jordan through ZIP codes 84009, 84095. This is part of our Salt Lake County delivery service area."
+        },
+        {
+          "name": "South Salt Lake",
+          "slug": "south-salt-lake",
+          "zipCodes": [
+            "84106",
+            "84115"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to South Salt Lake, Millcreek, and Salt Lake City."
+        },
+        {
+          "name": "Taylorsville",
+          "slug": "taylorsville",
+          "zipCodes": [
+            "84118",
+            "84119",
+            "84123",
+            "84129"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Taylorsville, Kearns, Murray, and West Valley City."
+        },
+        {
+          "name": "West Jordan",
+          "slug": "west-jordan",
+          "zipCodes": [
+            "84081",
+            "84084",
+            "84088"
+          ],
+          "summary": "Macro Plate Meal Prep supports West Jordan through ZIP codes 84081, 84084, 84088. This is part of our Salt Lake County delivery service area."
+        },
+        {
+          "name": "West Valley City",
+          "slug": "west-valley-city",
+          "zipCodes": [
+            "84118",
+            "84119",
+            "84120",
+            "84128"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to West Valley City, Kearns, and Taylorsville."
+        },
+        {
+          "name": "White City",
+          "slug": "white-city",
+          "zipCodes": [
+            "84094"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to White City and Sandy."
+        }
+      ]
+    },
+    {
+      "name": "Northern Utah County",
+      "slug": "northern-utah-county",
+      "summary": "Delivery coverage is limited to the listed Northern Utah County communities and ZIP codes, rather than all of Utah County.",
+      "localities": [
+        {
+          "name": "Alpine",
+          "slug": "alpine",
+          "zipCodes": [
+            "84004"
+          ],
+          "summary": "Macro Plate Meal Prep supports Alpine through ZIP code 84004. This is part of our Northern Utah County delivery service area."
+        },
+        {
+          "name": "American Fork",
+          "slug": "american-fork",
+          "zipCodes": [
+            "84003"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to American Fork and Highland."
+        },
+        {
+          "name": "Cedar Hills",
+          "slug": "cedar-hills",
+          "zipCodes": [
+            "84062"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Cedar Hills and Pleasant Grove."
+        },
+        {
+          "name": "Eagle Mountain",
+          "slug": "eagle-mountain",
+          "zipCodes": [
+            "84005"
+          ],
+          "summary": "Macro Plate Meal Prep supports Eagle Mountain through ZIP code 84005. This is part of our Northern Utah County delivery service area."
+        },
+        {
+          "name": "Highland",
+          "slug": "highland",
+          "zipCodes": [
+            "84003"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Highland and American Fork."
+        },
+        {
+          "name": "Lehi",
+          "slug": "lehi",
+          "zipCodes": [
+            "84043"
+          ],
+          "summary": "Macro Plate Meal Prep supports Lehi through ZIP code 84043. This is part of our Northern Utah County delivery service area."
+        },
+        {
+          "name": "Pleasant Grove",
+          "slug": "pleasant-grove",
+          "zipCodes": [
+            "84062"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Pleasant Grove and Cedar Hills."
+        },
+        {
+          "name": "Saratoga Springs",
+          "slug": "saratoga-springs",
+          "zipCodes": [
+            "84045"
+          ],
+          "summary": "Macro Plate Meal Prep supports Saratoga Springs through ZIP code 84045. This is part of our Northern Utah County delivery service area."
+        }
+      ]
+    },
+    {
+      "name": "Southern Davis County",
+      "slug": "southern-davis-county",
+      "summary": "Delivery coverage is limited to the listed Southern Davis County communities and ZIP codes, rather than all of Davis County.",
+      "localities": [
+        {
+          "name": "Bountiful",
+          "slug": "bountiful",
+          "zipCodes": [
+            "84010",
+            "84011"
+          ],
+          "summary": "Macro Plate Meal Prep supports Bountiful through ZIP codes 84010, 84011. This is part of our Southern Davis County delivery service area."
+        },
+        {
+          "name": "Centerville",
+          "slug": "centerville",
+          "zipCodes": [
+            "84014"
+          ],
+          "summary": "Macro Plate Meal Prep supports Centerville through ZIP code 84014. This is part of our Southern Davis County delivery service area."
+        },
+        {
+          "name": "Farmington",
+          "slug": "farmington",
+          "zipCodes": [
+            "84025"
+          ],
+          "summary": "Macro Plate Meal Prep supports Farmington through ZIP code 84025. This is part of our Southern Davis County delivery service area."
+        },
+        {
+          "name": "North Salt Lake",
+          "slug": "north-salt-lake",
+          "zipCodes": [
+            "84054"
+          ],
+          "summary": "Macro Plate Meal Prep supports North Salt Lake through ZIP code 84054. This is part of our Southern Davis County delivery service area."
+        },
+        {
+          "name": "West Bountiful",
+          "slug": "west-bountiful",
+          "zipCodes": [
+            "84087"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to West Bountiful and Woods Cross."
+        },
+        {
+          "name": "Woods Cross",
+          "slug": "woods-cross",
+          "zipCodes": [
+            "84087"
+          ],
+          "summary": "Macro Plate Meal Prep supports delivery to Woods Cross and West Bountiful."
+        }
+      ]
+    }
+  ]
+}

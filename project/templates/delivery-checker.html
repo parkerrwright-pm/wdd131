@@ -1,0 +1,15 @@
+<form id="delivery-form" novalidate>
+    <label for="delivery-zip">Delivery ZIP code</label>
+    <div class="delivery-fields">
+        <input id="delivery-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" placeholder="Enter ZIP code" required>
+        <button type="submit">Check delivery</button>
+    </div>
+</form>
+<div id="delivery-toast" class="delivery-toast" hidden>
+    <span id="delivery-icon" class="delivery-icon" aria-hidden="true"></span>
+    <div class="delivery-response">
+        <p id="delivery-message" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div id="delivery-area-links" hidden></div>
+    </div>
+    <button id="delivery-dismiss" type="button" aria-label="Dismiss delivery message">×</button>
+</div>

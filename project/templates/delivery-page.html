@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}} | Macro Plate Meal Prep</title>
+    <meta name="description" content="{{description}}">
+    {{seo}}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet">
+    <link rel="icon" type="image/webp" href="{{root}}images/macroplate-logo-2026.webp">
+    <link rel="stylesheet" href="{{root}}styles/hub.css">
+    <link rel="stylesheet" href="{{root}}styles/food-cost.css">
+    <link rel="stylesheet" href="{{root}}styles/delivery-pages.css">
+    <script type="module" src="{{root}}scripts/delivery-checker-ui.js?v=delivery2"></script>
+</head>
+<body>
+    <!-- Generated from data/service-areas.json and templates/delivery-page.html. -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="{{root}}index.html"><img src="{{root}}images/macroplate-logo-2026.webp" width="1147" height="493" alt="Macro Plate Knowledge Hub home"></a>
+            <nav aria-label="Main navigation"><ul class="nav-list">
+                <li><a href="{{root}}index.html">Home</a></li>
+                <li><a href="{{root}}knowledge-library.html">Knowledge Library</a></li>
+                <li><a href="{{root}}nutrition-tools.html">Nutrition Tools</a></li>
+                <li><a href="{{root}}get-started.html">Get Started</a></li>
+            </ul></nav>
+        </div>
+    </header>
+    <main class="container delivery-page">
+        <nav class="delivery-breadcrumbs" aria-label="Breadcrumb">{{breadcrumbs}}</nav>
+        <header class="delivery-intro">
+            <h1>{{heading}}</h1>
+            <p>{{summary}}</p>
+        </header>
+        <section id="delivery" class="delivery-checker" aria-labelledby="delivery-title">
+            <h2 id="delivery-title">Check your ZIP code</h2>
+            {{checker}}
+            <p class="delivery-fee">Standard delivery: ${{fee}} per delivery.</p>
+            <noscript><p>The interactive checker needs JavaScript. You can still review the complete supported ZIP lists and area links on this page.</p></noscript>
+        </section>
+        <details class="delivery-areas"><summary>{{coverageLabel}}</summary><div id="delivery-areas">
+        {{coverage}}
+        </div></details>
+    </main>
+    <footer class="site-footer"><div class="container">
+        <p>Macro Plate Knowledge Hub</p>
+        <a href="{{root}}delivery/">Delivery areas</a>
+    </div></footer>
+</body>
+</html>
