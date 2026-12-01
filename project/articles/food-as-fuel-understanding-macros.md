@@ -102,7 +102,7 @@ Food as Fuel: Understanding Macros
 What are Macronutrients?
 Food is foundational to life and supports our health and wellbeing in many ways. Macronutrients, or “macros,” are the nutrients from food that provide us with energy. These nutrients are carbohydrates (carbs), proteins and fats.
 
-The amount of energy food provides is measured in kilocalories, often shortened to just calories. We use calshortenedven when we are perfectly still—to breathe, pump blood, maintain our body temperature, etc. Outside of providing energy through calories, each off these macronutrients plays a unique role in supporting our body.
+The amount of energy food provides is measured in kilocalories, often shortened to just calories. We use calories even when we are perfectly still—to breathe, pump blood, maintain our body temperature, etc. Outside of providing energy through calories, each of these macronutrients plays a unique role in supporting our body.
 
 Over the years, you may have heard good or bad things about each macro. But because they all do different things, we need to eat a mix of them to stay healthy. The right amount of each one is different for every person. There is no one-size-fits-all approach.
 

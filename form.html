@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Review MacroPlate meal plans, healthy add-ons, and meal prep services.">
     <meta name="author" content="Parker Wright">
-    <link rel="stylesheet" href="../Week05/styles/form.css">
-    <script src="../Week05/scripts/form.js" defer></script>
-    <script src="../scripts/getdates.js" defer></script>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
     <title>MacroPlate Product Review Form</title>
 </head>
 <body>
@@ -15,14 +15,15 @@
             <h1>MacroPlate Product Review</h1>
         </header>
     
+    <main>
         <form method="get" action="review.html">
-        <label for="product">MacroPlate Product:</label>
+        <label for="product">MacroPlate Product: (required)</label>
         <select id="product" name="product" required>
             <option value="" disabled selected>Select a Product ...</option>
         </select>
 
         <fieldset>
-            <legend>Overall Rating:</legend>
+            <legend>Overall Rating: (required)</legend>
             <div class="star-rating">
             <input type="radio" name="stars" id="star-a" value="5" aria-label="5 stars" required/>
             <label for="star-a"></label>
@@ -42,7 +43,7 @@
         </fieldset>
 
 
-        <label for="installation">Date of First Delivery:</label>
+        <label for="installation">Date of First Delivery: (required)</label>
         <input type="date" id="installation" name="installation" required>
 
         <fieldset>
@@ -67,6 +68,7 @@
 
         <input type="submit" value="Submit Review">
     </form>
+    </main>
 <footer>
     <p>&copy; <span id="currentyear"></span> Parker Wright | Utah, USA</p>
     <p id="lastModified"></p>

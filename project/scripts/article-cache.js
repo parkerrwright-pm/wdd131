@@ -5,7 +5,7 @@ function loadArticleMarkdown(article) {
     const key = `macroplate-article:${article.file}`;
     if (articleRequests.has(key)) return articleRequests.get(key);
     try {
-        const saved = JSON.parse(sessionStorage.getItem(key));
+        const saved = JSON.parse(localStorage.getItem(key));
         if (saved && Date.now() - saved.time < articleCacheLifetime && typeof saved.markdown === 'string') {
             return Promise.resolve(saved.markdown);
         }
@@ -16,7 +16,7 @@ function loadArticleMarkdown(article) {
         if (!response.ok) throw new Error(`Could not load article: ${response.status}`);
         const markdown = await response.text();
         try {
-            sessionStorage.setItem(key, JSON.stringify({time: Date.now(), markdown}));
+            localStorage.setItem(key, JSON.stringify({time: Date.now(), markdown}));
         } catch {
             // Storage is optional.
         }

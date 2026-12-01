@@ -101,12 +101,12 @@ input[type="submit"] {
     font-family: Arial;
     font-size: 30px;
     transition: 0.2s ease;
-    color: orange;
+    color: #875000;
 }
 
 /* give label a hover state */
 .star-rating label:hover {
-    color: #ff69b4;
+    color: #74314f;
     transition: 0.2s ease;
 }
 

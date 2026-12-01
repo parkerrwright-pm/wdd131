@@ -14,7 +14,7 @@ Regular exercise can increase protein needs. The International Society of Sports
 
 ## Understanding your calculator result
 
-Our main result allocates 10–35% of estimated daily calories to protein. Activity changes those calories and the range. Other estimates shows a separate weight-based range. The methods follow the reference calculator.
+Our main result allocates 10–35% of estimated daily calories to protein. Activity changes those calories and the range. The “Other estimates” section shows a separate weight-based range. The methods follow the reference calculator.
 
 Our active male example, age 30, 180 cm and 80 kg, produces 67–236 g/day from calories and 80–144 g/day from weight. These are different benchmarks, not interchangeable targets. The highest value is not necessarily your goal. See the tool’s assumptions for formulas.
 
