@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore nutrition, meal preparation, and wellness resources from Macro Plate.">
+    <meta name="description" content="Schedule a free 30-minute nutritional assessment with a Macro Plate nutritional coach to explore your goals, habits, and meal prep options.">
     <meta name="author" content="Parker Wright">
     <title>Get Started | Macro Plate Knowledge Hub</title>
 
@@ -16,8 +16,10 @@
 
     <link rel="icon" type="image/webp" href="images/macroplate-logo-2026.webp">
     <link rel="stylesheet" href="styles/hub.css">
+    <link rel="stylesheet" href="styles/assessment.css?v=icons1">
     <script src="scripts/main.js" defer></script>
 
+    <script type="module" src="scripts/assessment.js?v=whatsapp3"></script>
 </head>
 
 <body>
@@ -39,15 +41,50 @@
         </div>
     </header>
 
-    <main class="container">
-        <h1>Get Started</h1>
-        <p>Take the next step toward your nutrition and wellness goals.</p>
+    <main class="container assessment-page">
+        <div class="assessment-layout">
+            <section class="assessment-details" aria-labelledby="assessment-title">
+                <div class="assessment-intro">
+                    <h1 id="assessment-title">Initial Nutrition Assessment</h1>
+                    <p class="assessment-label">Introductory session</p>
+                    <p>Talk with a Macro Plate nutritional coach about your goals, eating habits, and daily routine. Together, explore how meal prep services, wellness support, and supplement products could support your nutritional goals.</p>
+                    <ul class="assessment-facts" aria-label="Assessment details">
+                        <li>Free</li>
+                        <li>30 minutes</li>
+                        <li>Google Meet, phone, or WhatsApp call</li>
+                    </ul>
+                </div>
 
-        <section>
-            <h2>Free Nutritional Assessment</h2>
-            <p>Learn more about your needs with a free nutritional assessment.</p>
-            <p>Scheduling options are coming later.</p>
-        </section>
+                <h2 id="assessment-expect-title">What to expect</h2>
+                <ul class="assessment-checklist">
+                    <li><svg class="assessment-icon" data-icon="plate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><path d="M3 3v5a2 2 0 0 0 4 0V3M5 3v18M21 3c-2 2-2 6 0 8v10M21 3v8"/></svg><p><strong>Nutrition review:</strong> Discuss eating habits, food preferences, and current challenges.</p></li>
+                    <li><svg class="assessment-icon" data-icon="calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 11h18M7 15h2M15 15h2M7 18h2"/></svg><p><strong>Lifestyle and routine:</strong> Review how work, family life, and activity affect nutrition choices.</p></li>
+                    <li><svg class="assessment-icon" data-icon="target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="m11 13 7-7M18 2v4h4"/></svg><p><strong>Goal setting:</strong> Identify priorities and practical habits that support nutritional goals.</p></li>
+                    <li><svg class="assessment-icon" data-icon="conversation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 14H7l-4 3V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v6M9 17v1a2 2 0 0 0 2 2h6l4 3V12a2 2 0 0 0-2-2h-1"/></svg><p><strong>Personalized support:</strong> Explore how meal prep services, wellness support, and supplement products could fit your needs.</p></li>
+                </ul>
+                <p class="assessment-takeaway">Your coach will guide the conversation to identify your main priorities, practical habits to focus on, and how meal prep services, wellness support, and supplement products could support your nutritional goals.</p>
+            </section>
+
+            <section id="assessment-booking" class="assessment-booking" aria-labelledby="assessment-booking-title">
+                <div class="assessment-booking-header">
+                    <h2 id="assessment-booking-title">Book Your Assessment</h2>
+                    <p>Choose a time for your free 30-minute introductory session.</p>
+                </div>
+                <div class="assessment-booking-body">
+                    <p id="assessment-booking-status" class="assessment-booking-status" role="status">Online scheduling is being set up. Please check back soon.</p>
+                    <div id="assessment-booking-ready" hidden>
+                        <p>Choose an available time below and check the time zone shown in the booking calendar. Enter your contact details and preferred meeting method when booking.</p>
+                        <p>For a phone or WhatsApp call, your coach will call the number you provide. A Google Meet link is included as a backup.</p>
+                        <div id="assessment-booking-embed" class="assessment-embed" hidden></div>
+                        <p><a id="assessment-booking-link" class="button" hidden>Open booking page</a></p>
+                        <p>After completing your booking, you’ll receive a confirmation email and calendar invitation. Accept the invitation or use your calendar’s add-event option to save the appointment.</p>
+                    </div>
+                    <div id="assessment-contact" class="assessment-contact">
+                        <a id="assessment-whatsapp" class="button" href="https://api.whatsapp.com/send/?phone=18016519627&amp;text=Hi%20Macro%20Plate%2C%20I%20have%20a%20question%20about%20the%20free%20nutritional%20assessment." target="_self">Questions? Message us on WhatsApp</a>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">
