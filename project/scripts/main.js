@@ -47,7 +47,10 @@ function addArticleLinks(element, text) {
 }
 
 function displayMarkdown(markdown) {
-    const blocks = markdown.trim().split(/\r?\n\s*\r?\n/);
+    const blocks = markdown.replace(/\r\n/g, "\n")
+        .replace(/^(#{1,3} [^\n]*)$/gm, "\n\n$1\n\n")
+        .trim()
+        .split(/\n\s*\n/);
 
     // The page already displays the article title as its h1.
     if (blocks[0].startsWith("# ")) {

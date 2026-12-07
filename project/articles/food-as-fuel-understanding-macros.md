@@ -94,12 +94,14 @@ Nutrition doesn’t have to be overwhelming. By understanding macros, you learn 
 
 Whether you prefer learning through education, simplifying your routine with meal prep, or working closely with a nutrition professional, the solution is the same: knowledge plus consistency. When food works for you instead of against you, healthy eating becomes sustainable, satisfying, and empowering.
 
-### Ready to Take the Next Step?
+## Ready to Take the Next Step?
 
 Learning about macros is the foundation. Applying it with balanced meals, convenient meal prep, and personalized nutrition coaching can help turn knowledge into real-life results—one meal at a time.
 
-## Food as Fuel: Understanding Macros
+# Food as Fuel: Understanding Macros
+
 ## What are Macronutrients?
+
 Food is foundational to life and supports our health and wellbeing in many ways. Macronutrients, or “macros,” are the nutrients from food that provide us with energy. These nutrients are carbohydrates (carbs), proteins and fats.
 
 The amount of energy food provides is measured in kilocalories, often shortened to just calories. We use calories even when we are perfectly still—to breathe, pump blood, maintain our body temperature, etc. Outside of providing energy through calories, each of these macronutrients plays a unique role in supporting our body.
@@ -123,13 +125,14 @@ In the next step, we’ll talk more about how carbs and high-fiber foods can sup
 ## All About Carbs: Part 2
 
 Most foods have more than one macronutrient, but we usually group them based on which macro they have the most of. Foods that have carbs include:
-Fruits.
-Vegetables such as beets, corn, potatoes and squash.
-Grains and products like bread, pasta and baked desserts.
-Rice.
-Oats.
-Milk (can also be a source of protein and fat).
-Sugar and other sweeteners (honey, maple syrup, etc.).
+
+- Fruits.
+- Vegetables such as beets, corn, potatoes and squash.
+- Grains and products like bread, pasta and baked desserts.
+- Rice.
+- Oats.
+- Milk (can also be a source of protein and fat).
+- Sugar and other sweeteners (honey, maple syrup, etc.).
 
 All foods can be part of a healthy diet. How much we have and when we eat them can depend on many factors like the context, our health and our preferences.
 
@@ -138,6 +141,7 @@ For example, when you need quick energy (like before a workout), a banana is a g
 But if you have a long day ahead and only eat a banana, you might find yourself hungry again too soon. Adding fiber and pairing it with a protein or fat source can help slow digestion, keeping you full for longer.
 
 ## All About Fat: Part 1
+
 Fat gets a bad reputation, but it plays a crucial role in our bodies. Dietary fat is split into 3 types: unsaturated, saturated and trans fats.
 
 Unsaturated fats are usually from plant sources such as olive oil, nuts, seeds and avocados. Monounsaturated and polyunsaturated fats fall into this category. Omega-3 and omega-6 are polyunsaturated fats that are essential fatty acids because our body cannot make them, so we need to get them from our food.
@@ -159,23 +163,26 @@ In the kitchen: Imagine cooking without a source of fat. Food would be dry, less
 Although we should be mindful of how much and where we are getting fat from, we shouldn’t discount this important macronutrient.
 
 ## All About Protein: Part 1
+
 Protein plays a big structural role in our bodies. Protein is in the cells that make up our muscles, bones, hormones and more. Our bodies don’t store the extra protein we eat for later so it’s important to get enough, consistently through our diet.
 
 Protein is made up of smaller parts called amino acids. There are 20 different amino acids that humans use, and our bodies can make some of them. However, there are 9 amino acids that we can only get from the food we eat, and these are called essential amino acids.
 
 Foods that have all 9 essential amino acids are called complete proteins. Animal products (meat, eggs, dairy) are complete proteins but there are plant sources of complete proteins too:
-Soy (edamame, tofu, tempeh).
-Quinoa.
-Buckwheat.
-Spirulina.
+
+- Soy (edamame, tofu, tempeh).
+- Quinoa.
+- Buckwheat.
+- Spirulina.
 
 Other sources of protein include:
-Beans.
-Lentils.
-Chickpeas.
-Nuts.
-Seeds.
-Vegetables like spinach, broccoli and asparagus.
+
+- Beans.
+- Lentils.
+- Chickpeas.
+- Nuts.
+- Seeds.
+- Vegetables like spinach, broccoli and asparagus.
 
 Getting protein from a variety of sources helps ensure we are getting all the amino acids we need.
 
@@ -194,21 +201,25 @@ Did you know? Spreading out protein intake between meals may help with absorbing
 Tracking macronutrients (also called the macro diet) has become a popular trend. In this video, Karrie Bach, RDN discusses some considerations for whether or not this may be right for you.
 
 The macro diet involves calculating your daily calorie needs and dividing that into proportions of each macronutrient. Then, tracking and managing your food intake to fall in between these specific ranges. For example:
-45-65% of calories from carbs.
-20-35% of calories from fats.
-10-35% of calories from proteins.
+
+- 45-65% of calories from carbs.
+- 20-35% of calories from fats.
+- 10-35% of calories from proteins.
 
 These ranges are then converted to grams using these conversions:
-1 gram of carbs has 4 calories.
-1 gram of fat has 9 calories.
-1 gram of protein has 4 calories.
+
+- 1 gram of carbs has 4 calories.
+- 1 gram of fat has 9 calories.
+- 1 gram of protein has 4 calories.
 
 So, for someone who is aiming to eat around 2,000 calories per day with 50% of calories from carbs, 30% from fat and 20% from protein, they would eat about:
-250 grams of carbs.
-67 grams of fat.
-100 grams of protein.
+
+- 250 grams of carbs.
+- 67 grams of fat.
+- 100 grams of protein.
 
 ## Building Balanced Meals
+
 If tracking macros doesn’t sound right for you, creating an overall well-balanced plate can be a different way to think about meeting your nutrient needs. Having each macronutrient represented at meals can help make sure they are nutritious and filling.
 
 Aim to have half your meal be fruits and vegetables, about a quarter protein and a quarter whole grains. Remember the importance of variety to make sure you’re getting all the different nutrients your body needs to stay healthy.
@@ -222,18 +233,20 @@ This method provides some guidance without needing to strictly count macros. By 
 For snacks, consider pairing a carbohydrate source with a fat and/or protein source. Below are some ideas. Choose one item from each list to build your balanced snack.
 
 Carbohydrate source:
-Crackers.
-Toast.
-Tortilla or pita bread.
-Vegetables (carrots, celery sticks, peppers).
-Fruit (mixed berries, oranges, dried fruit).
+
+- Crackers.
+- Toast.
+- Tortilla or pita bread.
+- Vegetables (carrots, celery sticks, peppers).
+- Fruit (mixed berries, oranges, dried fruit).
 
 Fat/protein source:
-Nuts or nut butters.
-Canned tuna or other fish.
-Hummus.
-Cheese cubes.
-Yogurt.
+
+- Nuts or nut butters.
+- Canned tuna or other fish.
+- Hummus.
+- Cheese cubes.
+- Yogurt.
 
 With all the nutrition information out there, it may feel overwhelming when making food choices. Being prepared with nutrition knowledge can help you sift through the noise and empower you to make choices that match your goals and enhance your wellbeing.
 
