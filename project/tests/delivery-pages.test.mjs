@@ -44,6 +44,7 @@ test('all 41 local pages have complete distinct HTML and deliberately deferred S
     for(const file of manifest.files) {
         const html=await read(`delivery/${file}`);
         assert.equal((html.match(/<h1\b/g)||[]).length,1,file);
+        assert.match(html,/<img\b[^>]*\bloading="lazy"/,file);
         assert.match(html,/<meta name="robots" content="noindex,follow">/);
         assert.doesNotMatch(html,/rel="canonical"|\{\{\w+\}\}/);
         assert.match(html,/Standard delivery: \$10 per delivery/);
