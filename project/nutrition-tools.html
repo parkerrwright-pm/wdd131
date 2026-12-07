@@ -55,7 +55,7 @@
 
 
 
-            <div id="tool-tabs" class="tool-tabs" aria-label="Nutrition tools" hidden>
+            <div id="tool-tabs" class="tool-tabs" role="tablist" aria-label="Nutrition tools" hidden>
             <button id="tab-food-cost" type="button" data-tool="food-cost">Food Budget</button>
             <button id="tab-delivery" type="button" data-tool="delivery">Delivery ZIP</button>
             <button id="tab-protein" type="button" data-tool="protein">Protein</button>
@@ -176,7 +176,7 @@
                         <button type="button" data-period="weekly" aria-pressed="true">Weekly</button>
                         <button type="button" data-period="monthly" aria-pressed="false">Monthly</button>
                     </div>
-                    <div class="result-card live-grocery" aria-labelledby="monthly-title">
+                    <div class="result-card live-grocery" role="group" aria-labelledby="monthly-title">
                         <h3 id="monthly-title">Weekly Grocery Budget</h3>
                         <div aria-live="polite" aria-atomic="true">
                             <p id="monthly-grocery" class="monthly-total"></p>
@@ -194,7 +194,7 @@
                         <p id="plan-summary"></p>
                         <small id="plan-delivery-note">Delivery: $10 per week.</small>
                     </div>
-                    <div class="result-card meal-comparison" aria-labelledby="comparison-title">
+                    <div class="result-card meal-comparison" role="group" aria-labelledby="comparison-title">
                         <h3 id="comparison-title">Food Budget Before &amp; After Meal Prep</h3>
                         <p id="mixed-participants"></p>
                         <div id="mixed-budget-values">
