@@ -84,7 +84,7 @@ Both approaches work. The best one is the one you can stick with consistently.
 
 Knowing what to eat is only part of the equation. Applying that knowledge consistently is where many people struggle. Busy schedules, decision fatigue, and lack of planning often lead back to convenience foods and skipped meals.
 
-This is where meal prep and personalized nutrition coaching become powerful tools. Services like help bridge the gap between education and action by providing ready-to-eat, macro-balanced meals designed to support real health goals. When meals are already planned and prepared, consistency becomes easier.
+This is where meal prep and personalized nutrition coaching become powerful tools. Services help bridge the gap between education and action by providing ready-to-eat, macro-balanced meals designed to support real health goals. When meals are already planned and prepared, consistency becomes easier.
 
 One-on-one nutrition coaching adds another layer of support. A coach helps personalize macros, adjust portions, and guide food choices based on your lifestyle, preferences, and health needs. Instead of guessing, you gain clarity and confidence in how you eat.
 
@@ -198,7 +198,7 @@ Did you know? Spreading out protein intake between meals may help with absorbing
 
 ## Should I Track Macros?
 
-Tracking macronutrients (also called the macro diet) has become a popular trend. In this video, Karrie Bach, RDN discusses some considerations for whether or not this may be right for you.
+Tracking macronutrients (also called the macro diet) has become a popular trend.
 
 The macro diet involves calculating your daily calorie needs and dividing that into proportions of each macronutrient. Then, tracking and managing your food intake to fall in between these specific ranges. For example:
 

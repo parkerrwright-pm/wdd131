@@ -95,15 +95,6 @@ main section {
     height: auto;
 }
 
-.image-placeholder {
-    display: grid;
-    min-height: 220px;
-    place-items: center;
-    padding: 1rem;
-    background: #e4e9df;
-    text-align: center;
-}
-
 .button {
     display: inline-block;
     padding: 0.75rem 1rem;

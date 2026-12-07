@@ -172,9 +172,8 @@ Knowledge + consistency = results. Knowing what to eat is only half the battle.
 
 ### Take the Next Step
 
-- Schedule a nutrition consultation.
+- [Learn about a free nutrition assessment](get-started.html).
 - Try a week of Macro Plate meals.
-- Scan the QR code in the [original presentation](articles/Hormones-Unfiltered-What-Every-Woman-Should-Know.pdf) to learn more or book today.
 
 ## Resources & Next Steps
 
