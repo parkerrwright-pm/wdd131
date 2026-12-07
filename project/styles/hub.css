@@ -89,6 +89,12 @@ main section {
     margin-top: 0;
 }
 
+.hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .image-placeholder {
     display: grid;
     min-height: 220px;

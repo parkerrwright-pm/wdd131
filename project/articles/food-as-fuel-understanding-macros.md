@@ -98,8 +98,8 @@ Whether you prefer learning through education, simplifying your routine with mea
 
 Learning about macros is the foundation. Applying it with balanced meals, convenient meal prep, and personalized nutrition coaching can help turn knowledge into real-life results—one meal at a time.
 
-Food as Fuel: Understanding Macros
-What are Macronutrients?
+## Food as Fuel: Understanding Macros
+## What are Macronutrients?
 Food is foundational to life and supports our health and wellbeing in many ways. Macronutrients, or “macros,” are the nutrients from food that provide us with energy. These nutrients are carbohydrates (carbs), proteins and fats.
 
 The amount of energy food provides is measured in kilocalories, often shortened to just calories. We use calories even when we are perfectly still—to breathe, pump blood, maintain our body temperature, etc. Outside of providing energy through calories, each of these macronutrients plays a unique role in supporting our body.
@@ -108,7 +108,7 @@ Over the years, you may have heard good or bad things about each macro. But beca
 
 Understanding the food we eat helps deepen our appreciation for it so you can make choices that are right for you.
 
-All About Carbohydrates: Part 1
+## All About Carbohydrates: Part 1
 
 Carbohydrates are our body’s main energy source and the preferred energy source for our brain. Carbs are split into two categories, complex and simple.
 
@@ -120,7 +120,7 @@ Fiber is an important part of a healthy diet. It helps with digestion, blood sug
 
 In the next step, we’ll talk more about how carbs and high-fiber foods can support your health.
 
-All About Carbs: Part 2
+## All About Carbs: Part 2
 
 Most foods have more than one macronutrient, but we usually group them based on which macro they have the most of. Foods that have carbs include:
 Fruits.
@@ -137,7 +137,7 @@ For example, when you need quick energy (like before a workout), a banana is a g
 
 But if you have a long day ahead and only eat a banana, you might find yourself hungry again too soon. Adding fiber and pairing it with a protein or fat source can help slow digestion, keeping you full for longer.
 
-All About Fat: Part 1
+## All About Fat: Part 1
 Fat gets a bad reputation, but it plays a crucial role in our bodies. Dietary fat is split into 3 types: unsaturated, saturated and trans fats.
 
 Unsaturated fats are usually from plant sources such as olive oil, nuts, seeds and avocados. Monounsaturated and polyunsaturated fats fall into this category. Omega-3 and omega-6 are polyunsaturated fats that are essential fatty acids because our body cannot make them, so we need to get them from our food.
@@ -146,7 +146,7 @@ Saturated fats are mostly from animal sources with some exceptions like coconut 
 
 Trans fat was once widely added to foods like margarine, shortening and baked goods as partially hydrogenated oil. But trans fat was linked to poor health and conditions like heart disease and stroke. From then, added trans fat has been banned in many countries but can still be found in some processed foods.
 
-All About Fat: Part 2
+## All About Fat: Part 2
 
 Having fat in our diet is important. It helps us absorb nutrients, strengthens our immune system, is needed to make hormones and even enhances the health of our skin and nails. Let’s talk about how.
 
@@ -158,7 +158,7 @@ In the kitchen: Imagine cooking without a source of fat. Food would be dry, less
 
 Although we should be mindful of how much and where we are getting fat from, we shouldn’t discount this important macronutrient.
 
-All About Protein: Part 1
+## All About Protein: Part 1
 Protein plays a big structural role in our bodies. Protein is in the cells that make up our muscles, bones, hormones and more. Our bodies don’t store the extra protein we eat for later so it’s important to get enough, consistently through our diet.
 
 Protein is made up of smaller parts called amino acids. There are 20 different amino acids that humans use, and our bodies can make some of them. However, there are 9 amino acids that we can only get from the food we eat, and these are called essential amino acids.
@@ -179,7 +179,7 @@ Vegetables like spinach, broccoli and asparagus.
 
 Getting protein from a variety of sources helps ensure we are getting all the amino acids we need.
 
-All About Protein: Part 2
+## All About Protein: Part 2
 
 If you consume a lot of health media, there’s a lot of emphasis on getting enough protein. Besides eating the right amount, we should also think about getting protein from different places.
 
@@ -189,7 +189,7 @@ Older adults, people with reduced protein options or those who have a high energ
 
 Did you know? Spreading out protein intake between meals may help with absorbing it and muscle growth.
 
-Should I Track Macros?
+## Should I Track Macros?
 
 Tracking macronutrients (also called the macro diet) has become a popular trend. In this video, Karrie Bach, RDN discusses some considerations for whether or not this may be right for you.
 
@@ -208,7 +208,7 @@ So, for someone who is aiming to eat around 2,000 calories per day with 50% of c
 67 grams of fat.
 100 grams of protein.
 
-Building Balanced Meals
+## Building Balanced Meals
 If tracking macros doesn’t sound right for you, creating an overall well-balanced plate can be a different way to think about meeting your nutrient needs. Having each macronutrient represented at meals can help make sure they are nutritious and filling.
 
 Aim to have half your meal be fruits and vegetables, about a quarter protein and a quarter whole grains. Remember the importance of variety to make sure you’re getting all the different nutrients your body needs to stay healthy.
@@ -217,7 +217,7 @@ You can always refer back to previous steps if you want ideas for what foods to 
 
 This method provides some guidance without needing to strictly count macros. By thinking about the types of food and food groups you include, rather than specific nutrients, you can still make smart choices about what you eat and reach your health goals effectively.
 
-Building Balanced Snacks
+## Building Balanced Snacks
 
 For snacks, consider pairing a carbohydrate source with a fat and/or protein source. Below are some ideas. Choose one item from each list to build your balanced snack.
 
