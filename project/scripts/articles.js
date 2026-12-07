@@ -12,5 +12,12 @@ const articles = [
         summary: "Understand protein intake benchmarks, food sources, and the estimates shown by our protein calculator.",
         category: "Nutrition Basics",
         file: "articles/how-much-protein-do-i-need.md"
+    },
+    {
+        id: "hormones-unfiltered",
+        title: "Hormones Unfiltered: What Every Woman Should Know",
+        summary: "Explore hormonal changes during menopause, nutrition, healthy habits, and resources.",
+        category: "Wellness",
+        file: "articles/hormones-unfiltered.md"
     }
 ];
