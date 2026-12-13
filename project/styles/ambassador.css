@@ -1,0 +1,250 @@
+.ambassador-page {
+    overflow-wrap: anywhere;
+}
+
+.ambassador-page [hidden] {
+    display: none;
+}
+
+.ambassador-page a:focus-visible,
+.ambassador-page summary:focus-visible,
+.ambassador-skip:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 4px;
+}
+
+.ambassador-skip {
+    position: absolute;
+    left: 1rem;
+    top: -5rem;
+    padding: .75rem 1rem;
+    background: white;
+    z-index: 1;
+}
+
+.ambassador-skip:focus {
+    top: 1rem;
+}
+
+.ambassador-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 0;
+}
+
+.ambassador-hero h1 {
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    margin-block: .75rem 1rem;
+}
+
+.ambassador-slogan {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.ambassador-hero-image {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ambassador-small {
+    font-size: .95rem;
+}
+
+.ambassador-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    padding-left: 1.5rem;
+}
+
+.ambassador-steps li::marker {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.ambassador-steps h3 {
+    margin-block: 0 .75rem;
+}
+
+.ambassador-tiers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin-block: 1.5rem;
+}
+
+.ambassador-tiers li {
+    padding: 1.25rem;
+    border: 1px solid var(--secondary);
+    border-radius: 6px;
+    background: #e4e9df;
+    min-width: 0;
+}
+
+.ambassador-tiers h3 {
+    margin-block: 0 1rem;
+    font-size: 1.15rem;
+}
+
+.ambassador-discount {
+    margin-block: 0 .75rem;
+    color: var(--primary);
+    font-size: 2.25rem;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.ambassador-discount span {
+    display: block;
+    font-size: 1rem;
+}
+
+.ambassador-tiers p:last-child {
+    margin-bottom: 0;
+}
+
+.ambassador-reward-note {
+    max-width: 56rem;
+    padding-left: 1rem;
+    border-left: 4px solid var(--secondary);
+}
+
+.ambassador-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.ambassador-columns section {
+    margin-top: 0;
+}
+
+.ambassador-list {
+    padding-left: 1.4rem;
+}
+
+.ambassador-list li {
+    margin-bottom: .6rem;
+}
+
+.ambassador-onboarding {
+    padding: 1.25rem;
+    border: 1px solid var(--secondary);
+    border-radius: 6px;
+    background: white;
+}
+
+.ambassador-onboarding summary {
+    color: var(--primary);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.ambassador-onboarding ol {
+    padding-left: 1.5rem;
+    margin-bottom: 0;
+}
+
+.ambassador-onboarding li {
+    padding-left: .25rem;
+    margin-block: 1rem;
+}
+
+.ambassador-onboarding li:last-child {
+    margin-bottom: 0;
+}
+
+.ambassador-rules {
+    max-width: 56rem;
+}
+
+#apply,
+#program-terms {
+    scroll-margin-top: 1rem;
+}
+
+.ambassador-application {
+    border: 1px solid var(--secondary);
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.ambassador-application-header {
+    padding: 1.5rem;
+    background: var(--primary);
+    color: white;
+}
+
+.ambassador-application-header h2 {
+    margin-top: 0;
+}
+
+.ambassador-application-header p {
+    margin-bottom: 0;
+}
+
+.ambassador-application-body {
+    padding: 1.5rem;
+}
+
+.ambassador-application-body h3 {
+    margin-top: 0;
+}
+
+.ambassador-application-status {
+    padding: 1rem;
+    background: #e4e9df;
+    border-left: 4px solid var(--secondary);
+}
+
+#ambassador-form-embed {
+    min-width: 0;
+}
+
+.ambassador-form-frame {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 2200px;
+    border: 0;
+}
+
+@media (max-width: 700px) {
+    .ambassador-hero,
+    .ambassador-steps,
+    .ambassador-columns {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .ambassador-hero-image {
+        height: 260px;
+    }
+
+    .ambassador-steps {
+        gap: 1rem;
+    }
+
+    .ambassador-columns {
+        gap: 0;
+    }
+
+    .ambassador-application-header,
+    .ambassador-application-body {
+        padding: 1.1rem;
+    }
+
+    .ambassador-page .button {
+        max-width: 100%;
+        text-align: center;
+    }
+}

@@ -3,6 +3,8 @@
   "type": "module",
   "scripts": {
     "build:delivery": "node scripts/build-delivery-pages.mjs",
-    "test:delivery": "node --test tests/delivery-pages.test.mjs"
+    "test:delivery": "node --test tests/delivery-pages.test.mjs",
+    "test:ambassador": "node --test tests/ambassador.test.mjs",
+    "test": "node --test tests/*.test.mjs"
   }
 }
